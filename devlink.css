@@ -1,0 +1,163 @@
+/* Centralização */ 
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    text-align: center;
+}
+
+/* Foto do perfil */
+.perfil {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    transition: all 0.4s ease;
+    border: 1px solid rgba(0,0,0,0.2);
+}
+
+/* Username */
+.username {
+    margin: 0 0 20px 0;
+}
+
+/* Toggle switch (TRANSPARENTE) */
+.toggle-switch {
+    width: 70px;
+    height: 35px;
+    background-color: transparent !important; 
+    border: 2px solid rgba(0,0,0,0.3); 
+    border-radius: 20px;
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    padding: 3px;
+    margin-bottom: 25px;
+    transition: border-color 0.4s ease;
+}
+
+/* Modo escuro — mantém transparente */
+.dark-mode .toggle-switch {
+    border-color: rgba(255,255,255,0.4);
+}
+
+/* Botão do toggle */
+.toggle-knob {
+    width: 28px;
+    height: 28px;
+    background-color: transparent !important; /* transparente */
+    border: 2px solid rgba(0,0,0,0.4); 
+    border-radius: 50%;
+    position: absolute;
+    left: 3px; 
+    top: 3.5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: left 0.4s ease, border-color 0.4s ease;
+}
+
+/* Modo escuro knob */
+.dark-mode .toggle-knob {
+    border-color: rgba(255,255,255,0.4);
+}
+
+/* Ícones dentro do knob */
+.toggle-knob .icon {
+    position: absolute;
+    font-size: 16px;
+    transition: opacity 0.4s ease;
+}
+
+.icon.sun {
+    color: #FFD700;
+    opacity: 1;
+}
+
+.icon.moon {
+    color: #8A2BE2;
+    opacity: 0;
+}
+
+/* Links verticais */
+.links-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.link-box {
+    padding: 14px 200px;
+    background-color: transparent;
+    color: #000;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    border: 1px solid rgba(0, 0, 0, 0.25);
+}
+
+.link-box:hover {
+    background-color: rgba(200, 200, 255, 0.9);
+}
+
+/* Texto dos botões no modo escuro */
+.dark-mode .link-box {
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.25); 
+}
+
+/* Links redes sociais horizontais */
+.social-links {
+    display: flex;
+    gap: 15px;
+}
+
+/* ÍCONES (SVG) — CONTORNO PRETO NO MODO CLARO */
+.social-links svg {
+    width: 40px;
+    height: 40px;
+    fill: none !important; 
+    stroke: #000 !important;
+    transition: stroke 0.3s ease;
+}
+
+/* MODO ESCURO — CONTORNO BRANCO */
+.dark-mode .social-links svg {
+    stroke: #ffffff !important;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+    .perfil {
+        width: 90px;
+        height: 90px;
+    }
+
+    .link-box {
+        padding: 12px 25px;
+    }
+
+    .toggle-switch {
+        width: 60px;
+        height: 30px;
+    }
+
+    .toggle-knob {
+        width: 24px;
+        height: 24px;
+        top: 3px;
+    }
+}
